@@ -312,6 +312,65 @@
       border-radius:12px;
       border:1px solid rgba(255,255,255,0.06);
     }
+
+    /* AetherCine digital business card */
+    .business-profile{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      padding:4px 0 18px;
+      margin-bottom:14px;
+      border-bottom:1px solid rgba(255,255,255,0.09);
+    }
+    .business-profile-logo{
+      display:block;
+      width:104px;
+      height:104px;
+      object-fit:contain;
+      flex:0 0 104px;
+      padding:8px;
+      border-radius:14px;
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.08);
+    }
+    .business-profile-copy{min-width:0}
+    .business-profile-copy h3{
+      margin:0 0 4px;
+      color:var(--white);
+      font-size:1.3rem;
+      letter-spacing:0.01em;
+    }
+    .business-profile-copy p{
+      margin:0;
+      color:var(--muted);
+      font-size:0.94rem;
+    }
+    .business-profile-copy .brand-name{
+      margin-top:5px;
+      color:var(--accent);
+      font-size:0.82rem;
+      font-weight:700;
+      letter-spacing:0.12em;
+      text-transform:uppercase;
+    }
+    .save-contact-row{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+      margin:0 0 16px;
+    }
+    .save-contact-note{
+      color:var(--muted);
+      font-size:0.82rem;
+      flex:1 1 180px;
+    }
+    .contact-detail-label{color:var(--muted); font-weight:700}
+    @media (max-width:480px){
+      .business-profile{align-items:flex-start; gap:12px}
+      .business-profile-logo{width:82px; height:82px; flex-basis:82px}
+      .business-profile-copy h3{font-size:1.12rem}
+    }
     .contact-card p{
       margin:6px 0;
       color:#e2e2e2;
@@ -545,13 +604,30 @@
   <!-- CONTACT -->
   <section id="contact" style="margin-top:32px">
     <h2>Contact</h2>
+    <p style="color:#cfcfcf">Connect with Khristina Misiuchenka or save the contact to your phone.</p>
     <div class="contact-row">
 
       <!-- CONTACT INFO + QR -->
       <div class="contact-card">
-        <p><strong>Phone:</strong> 559 484 88 19</p>
+        <div class="business-profile">
+          <img class="business-profile-logo" src="assets/aethercine-logo-white.png" alt="AetherCine logo">
+          <div class="business-profile-copy">
+            <h3>Khristina Misiuchenka</h3>
+            <p>Independent Creator</p>
+            <div class="brand-name">AetherCine</div>
+          </div>
+        </div>
+
+        <div class="save-contact-row">
+          <a class="btn" href="assets/AetherCine-Khristina-Misiuchenka.vcf" download="Khristina-Misiuchenka.vcf" type="text/vcard">
+            &#8595; Save Contact
+          </a>
+          <span class="save-contact-note">Add my contact details directly to your phone.</span>
+        </div>
+
+        <p><strong>Phone:</strong> <a href="tel:+15594848819">559 484 88 19</a></p>
         <p><strong>Email:</strong>
-          <a href="mailto:khrstina.fpv@gmail.com">khrstina.fpv@gmail.com</a>
+          <a href="mailto:khristina.fpv@gmail.com">khristina.fpv@gmail.com</a>
         </p>
         <p><strong>Instagram:</strong>
           <a href="https://www.instagram.com/khrstina_fpv/" target="_blank">@khristina_fpv</a>
@@ -560,7 +636,7 @@
           <a href="https://www.youtube.com/@Aether_Cine" target="_blank">Aether_Cine</a>
         </p>
         <p><strong>Website:</strong>
-          <a href="https://www.aethercine.com" target="_blank">www.aethercine.com</a>
+          <a href="https://johnlnl.github.io/aethercine/" target="_blank" rel="noopener">johnlnl.github.io/aethercine</a>
         </p>
 
         <!-- QR CODES -->
@@ -723,4 +799,3 @@
 
 </body>
 </html>
-
