@@ -12,6 +12,10 @@ Phone: +1 559 484 8819 (formatted from the number in the original site code)
 Email: khristina.fpv@gmail.com
 Website: https://johnlnl.github.io/aethercine/
 
+Site updates in this version:
+- "Work with me" now scrolls directly to the "Request a video service" form.
+- Location references in the website copy and request-form placeholder now say Anaheim, CA.
+
 How to publish on GitHub Pages:
 1. Make a backup of your current index.html.
 2. Replace the repository's index.html with this package's index.html.
